@@ -1,0 +1,5 @@
+{
+  "name": "AI Keyword Planner",
+  "description": "A simple tool to generate keyword ideas and metrics using AI, simulating Google's Keyword Planner. Enter a keyword to get a list of related terms with their average monthly searches, competition level, and estimated bid ranges.",
+  "requestFramePermissions": []
+}
